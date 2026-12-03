@@ -3,7 +3,7 @@
 namespace app\models;
 
 use Yii;
-use yii\web\IdentityInterface
+use yii\web\IdentityInterface;
 
 /**
  * This is the model class for table "user".
@@ -127,5 +127,10 @@ class User extends \yii\db\ActiveRecord implements IdentityInterface
      public static function findByUsername($username)
     {
         return static::findOne(['username' => $username]);
+    }
+
+    //Кусьминова проверка на админа
+    public function isAdmin() {
+        return(bool)$this->admin;
     }
 }
