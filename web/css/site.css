@@ -86,3 +86,15 @@ a.desc:after {
 .form-group {
     margin-bottom: 1rem;
 }
+
+/* Кусьминова Шрифт и Лого */
+
+@font-face {
+    font-family: "Jost-Medium.ttf";
+    src: url("../fonts/Jost-Medium.ttf");
+}
+
+.logo {
+    color: #ffcc00;
+    font-family: "Jost-Medium.ttf";
+}

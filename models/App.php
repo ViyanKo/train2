@@ -53,11 +53,11 @@ class App extends \yii\db\ActiveRecord
     {
         return [
             'id' => 'ID',
-            'user_id' => 'User ID',
-            'course_id' => 'Course ID',
-            'start_date' => 'Start Date',
-            'payment' => 'Payment',
-            'feedback' => 'Feedback',
+            'user_id' => 'ID пользователя',
+            'course_id' => 'ID курса',
+            'start_date' => 'Дата начала',
+            'payment' => 'Способ оплаты',
+            'feedback' => 'Отзыв',
         ];
     }
 

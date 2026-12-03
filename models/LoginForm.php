@@ -19,6 +19,14 @@ class LoginForm extends Model
 
     private $_user = false;
 
+    public function attributeLabels()
+    {
+        return [
+            'username' => 'Логин',
+            'rememberMe' => 'Запомнить меня',
+            'password' => 'Пароль',
+        ];
+    }
 
     /**
      * @return array the validation rules.
